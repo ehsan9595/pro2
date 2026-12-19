@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top, #252015, #0b0b0b 60%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    background-color: #18181b;
+    border: 1px solid #303036;
+    border-radius: 24px;
+    padding: 36px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.heading {
+    margin-bottom: 32px;
+}
+
+h1 {
+    font-size: 30px;
+    margin: 0 0 12px;
+    color: #ffffff;
+}
+
+.heading p {
+    color: #a1a1aa;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+label {
+    color: #e4e4e7;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    background-color: #101012;
+    border: 1px solid #35353a;
+    border-radius: 10px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #71717a;
+}
+
+input:focus {
+    border-color: #ff7900;
+    box-shadow: 0 0 0 3px rgba(255, 121, 0, 0.15);
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    background-color: #ff7900;
+    color: #0b0b0b;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff952e;
+    box-shadow: 0 4px 20px rgba(255, 121, 0, 0.25);
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#message {
+    font-size: 14px;
+    color: #ff952e;
+    text-align: center;
+    line-height: 1.6;
+    margin: 20px 0 0;
+}
+
+#message:empty {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
